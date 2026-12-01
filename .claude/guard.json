@@ -1,0 +1,14 @@
+{
+  "blocked_commands": [
+    "\\brm\\s+-[a-z]*r[a-z]*f|\\brm\\s+-[a-z]*f[a-z]*r",
+    "\\bgit\\s+push\\b.*(\\s--force\\b|\\s-f\\b)",
+    "\\bgit\\s+reset\\s+--hard\\b",
+    "\\bdrop\\s+(table|database)\\b",
+    "\\.claude[\\\\/](settings\\.json|guard\\.json|hooks)",
+    "tests-passed"
+  ],
+  "protected_paths": [".env", ".claude/settings.json", ".claude/guard.json", ".claude/hooks/", "migrations/"],
+  "source_dirs": ["src"],
+  "source_exts": [".py"],
+  "tests_marker": ".claude/state/tests-passed"
+}
